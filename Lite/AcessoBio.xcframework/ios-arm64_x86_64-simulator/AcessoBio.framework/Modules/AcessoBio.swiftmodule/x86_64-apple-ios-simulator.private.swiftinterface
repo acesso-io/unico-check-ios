@@ -16,6 +16,7 @@ import CoreTelephony
 import CryptoKit
 import DeveloperToolsSupport
 import Foundation
+import ImageIO
 import Security
 import ShieldPtr
 import Swift
@@ -110,7 +111,6 @@ extension AcessoBio.UnicoFaceCameraPresenter : AcessoBio.UnicoFaceCameraPresente
   case TAKE_PICTURE_ERROR = 73001
   case ERROR_MINIMUM_API = 73003
   case ERROR_SIMULATOR = 73006
-  case ERROR_DOCUMENT_CAMERA = 73905
   case NETWORK_ERROR = 73100
   case JSON_NOT_FOUND = 73200
   case JSON_INVALID = 73202
@@ -185,6 +185,12 @@ extension AcessoBio.ErrorBio : Swift.Error {
   @objc public func getColorIconTakePictureButton() -> Any!
   #endif
   #if compiler(>=5.3) && $NonescapableTypes
+  @objc public func getColorBackgroundBottomDocument() -> Any!
+  #endif
+  #if compiler(>=5.3) && $NonescapableTypes
+  @objc public func getColorTextBottomDocument() -> Any!
+  #endif
+  #if compiler(>=5.3) && $NonescapableTypes
   @objc public func getColorSilhouetteSuccess() -> Any!
   #endif
   #if compiler(>=5.3) && $NonescapableTypes
@@ -223,9 +229,6 @@ extension AcessoBio.UnicoCheckThemes {
   @objc deinit
 }
 extension AcessoBio.UnicoCheckLivenessAdapter {
-  #if compiler(>=5.3) && $NonescapableTypes
-  public func onRenewKeyBody(newKeyBody: Swift.String?)
-  #endif
   #if compiler(>=5.3) && $NonescapableTypes
   public func onTelemetryListener(_ event: Swift.String?)
   #endif
@@ -344,11 +347,6 @@ extension AcessoBio.UnicoSetupData : Swift.Decodable {
   #if compiler(>=5.3) && $NonescapableTypes
   @objc public func send(_ saveAttempt: Swift.Bool, setupData: AcessoBio.UnicoSetupData, isSdkSEnabled: Swift.Bool, success: ((Swift.String) -> Swift.Void)?, failure: ((AcessoBio.ErrorBio) -> Swift.Void)?)
   #endif
-  @objc deinit
-}
-@_inheritsConvenienceInitializers @objc(ObjCFeatureFlagManager) public class FeatureFlagManagerObjCBridge : ObjectiveC.NSObject {
-  @objc public static func isBackendJwtEnabled() -> Swift.Bool
-  @objc override dynamic public init()
   @objc deinit
 }
 public protocol CallbackWorker {
@@ -505,7 +503,7 @@ public protocol Cancellable {
   @objc public func makeSensorsWorkerFactory() -> any AcessoBio.SensorsWorkerFactory
   @objc deinit
 }
-@_inheritsConvenienceInitializers @available(*, deprecated, message: "Document capture was discontinued and will be removed in a future version.")
+@_inheritsConvenienceInitializers @available(*, deprecated, message: "Document capture is deprecated and will be removed in a future version.")
 @objc public class DocumentResult : AcessoBio.CaptureResult {
   #if compiler(>=5.3) && $NonescapableTypes
   @objc override public init(base64: Swift.String!, encrypted: Swift.String!)
@@ -589,7 +587,7 @@ public protocol Cancellable {
   @objc deinit
 }
 @objc public enum OpenCameraType : Swift.Int {
-  case selfie = 0
+  case selfie = 0, document
   #if compiler(>=5.3) && $NonescapableTypes
   public init?(rawValue: Swift.Int)
   #endif
@@ -599,7 +597,7 @@ public protocol Cancellable {
   }
 }
 @objc public enum OpenCaptureType : Swift.Int {
-  case normal = 0, smart, smartlive, webapp
+  case normal = 0, documents, smart, smartlive, webapp
   #if compiler(>=5.3) && $NonescapableTypes
   public init?(rawValue: Swift.Int)
   #endif
@@ -657,6 +655,12 @@ public protocol Cancellable {
   #endif
   #if compiler(>=5.3) && $NonescapableTypes
   @objc public func getColorIconTakePictureButton() -> Any!
+  #endif
+  #if compiler(>=5.3) && $NonescapableTypes
+  @objc public func getColorBackgroundBottomDocument() -> Any!
+  #endif
+  #if compiler(>=5.3) && $NonescapableTypes
+  @objc public func getColorTextBottomDocument() -> Any!
   #endif
   #if compiler(>=5.3) && $NonescapableTypes
   @objc public func getColorSilhouetteSuccess() -> Any!

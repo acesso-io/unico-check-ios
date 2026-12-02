@@ -16,6 +16,9 @@
 - (id) getColorTextMessage;
 - (id) getColorBackgroundTakePictureButton;
 - (id) getColorIconTakePictureButton;
+// Document capture is deprecated: these two colours go away with it in a future version.
+- (id) getColorBackgroundBottomDocument __attribute__((deprecated("Document capture is deprecated and will be removed in a future version.")));
+- (id) getColorTextBottomDocument __attribute__((deprecated("Document capture is deprecated and will be removed in a future version.")));
 - (id) getColorSilhouetteSuccess;
 - (id) getColorSilhouetteError;
 - (id) getColorSilhouetteNeutral;
@@ -24,10 +27,6 @@
 
 - (id) getProgressBarColor;
 - (id) getCancelButtonIconColor;
-
-// Document capture was discontinued: kept optional so existing implementations keep compiling.
-- (id) getColorBackgroundBottomDocument __attribute__((deprecated("Document capture was discontinued. This colour is no longer read by the SDK and will be removed in a future version.")));
-- (id) getColorTextBottomDocument __attribute__((deprecated("Document capture was discontinued. This colour is no longer read by the SDK and will be removed in a future version.")));
 
 @end
 
