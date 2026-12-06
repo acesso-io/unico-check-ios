@@ -12,6 +12,7 @@
 #import "SelfieCameraDelegate.h"
 #import "DocumentCameraDelegate.h"
 #import "AcessoBioCameraOpener.h"
+#import "UnicoPrepareListener.h"
 @protocol AcessoBioConfigDataSource;
 
 @protocol AcessoBioCameraDelegate
@@ -26,10 +27,20 @@
 
 /// Prepares the SDK and opens the selfie capture using only the webAppToken (no sdkKey configured in the app).
 /// The sdkKey is resolved by the backend from the token. Results and errors (prepare or capture) arrive on the delegate.
-/// This is the only entry point of the capture lite edition (SPM product unicocheck-ios-spm-lite).
 - (void)prepareAndOpenSelfieCamera:(id <AcessoBioSelfieDelegate>)delegate
                        webAppToken:(NSString *)webAppToken
-    NS_SWIFT_NAME(prepareAndOpenSelfieCamera(_:webAppToken:));
+    NS_SWIFT_NAME(prepareAndOpenSelfieCamera(_:webAppToken:))
+    __attribute__((deprecated("Use prepare(_:listener:) and UnicoOpener.open(_:) instead.")));
+
+/// Prepares the capture from the webAppToken (no sdkKey configured in the app) without showing any SDK screen,
+/// then calls `onReady:` with an opener; `UnicoOpener.open:` shows the capture.
+/// This is the entry point of the capture lite edition.
+/// Prepare shows no permission prompt and does not use the camera, the microphone or location updates.
+/// Keep a strong reference to the object returned by `build()` until the final outcome of `open:`;
+/// without it `open:` answers 73306.
+- (void)prepare:(NSString *)webAppToken
+       listener:(id <UnicoPrepareListener>)listener
+    NS_SWIFT_NAME(prepare(_:listener:));
 
 @end
 

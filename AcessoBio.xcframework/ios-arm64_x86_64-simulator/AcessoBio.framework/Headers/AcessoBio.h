@@ -9,6 +9,10 @@
 #import <Foundation/Foundation.h>
 #import "AcessoBioManager.h"
 #import "AcessoBio/AcessoBioManagerDelegate.h"
+#import "AcessoBio/UnicoListener.h"
+#import "AcessoBio/UnicoPrepareListener.h"
+#import "AcessoBio/UnicoOpener.h"
+#import "AcessoBio/UnicoResultListener.h"
 
 //! Project version number for AcessoBio.
 FOUNDATION_EXPORT double AcessoBioVersionNumber;

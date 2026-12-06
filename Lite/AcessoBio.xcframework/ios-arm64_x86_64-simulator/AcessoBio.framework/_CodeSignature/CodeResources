@@ -10,15 +10,15 @@
 		</data>
 		<key>Headers/AcessoBio-Swift.h</key>
 		<data>
-		Nw94aqXdq1Y2ubD3xIaPa41rHp0=
+		yH8s3gqjEezDTWm5WTDza9Mphfg=
 		</data>
 		<key>Headers/AcessoBio.h</key>
 		<data>
-		GI0tggDs/TGNRCsYDa4mQSU1QBY=
+		IUixbWWILELoTbPnEqKLrTCGHBI=
 		</data>
 		<key>Headers/AcessoBioCameraDelegate.h</key>
 		<data>
-		sbqkEbhIwxAiIpi7SZS8dBN+CcQ=
+		lPaceZU17/XZ1M4+UpgQPWBqEns=
 		</data>
 		<key>Headers/AcessoBioCameraImpl.h</key>
 		<data>
@@ -42,7 +42,7 @@
 		</data>
 		<key>Headers/AcessoBioManager.h</key>
 		<data>
-		lfdaKbjzrfkI4arB2EP6sl76SDU=
+		RQpBBmI8hesc0Is7E7SUnONoMuo=
 		</data>
 		<key>Headers/AcessoBioManagerDelegate.h</key>
 		<data>
@@ -108,6 +108,22 @@
 		<data>
 		bShXwFJnxi7VxXFP6KPAB9bL7g0=
 		</data>
+		<key>Headers/UnicoListener.h</key>
+		<data>
+		gH1xRCskU+llMDajR3ZUkMZVybU=
+		</data>
+		<key>Headers/UnicoOpener.h</key>
+		<data>
+		D715gHJMjxEQJZtYAYN4hp9C4ag=
+		</data>
+		<key>Headers/UnicoPrepareListener.h</key>
+		<data>
+		N5cGMtOmcuvEuqaQ+LIq9F2zDLU=
+		</data>
+		<key>Headers/UnicoResultListener.h</key>
+		<data>
+		9KeN1PEvkSYoT+HuYmiAfRJAHAc=
+		</data>
 		<key>Headers/iAcessoBioBuilder.h</key>
 		<data>
 		o3qoglPwMhtDrRMGYs0hwfY8B6s=
@@ -122,7 +138,7 @@
 		</data>
 		<key>Modules/AcessoBio.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		iGCWd1wAelos54SoBd8r2kNpmSk=
+		XgzBH8wJNxMGfQZkjarcpsOd1yI=
 		</data>
 		<key>Modules/AcessoBio.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<data>
@@ -130,11 +146,11 @@
 		</data>
 		<key>Modules/AcessoBio.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		iGCWd1wAelos54SoBd8r2kNpmSk=
+		XgzBH8wJNxMGfQZkjarcpsOd1yI=
 		</data>
 		<key>Modules/AcessoBio.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		Bw9TKWeBvCF/tZreSNc3ZIuhb3M=
+		coZJb9BVE7I+Vec1p40FrIoJNAs=
 		</data>
 		<key>Modules/AcessoBio.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
@@ -142,7 +158,7 @@
 		</data>
 		<key>Modules/AcessoBio.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		kb/lYsVVsRY8c84zIELJMDcv6E4=
+		zILo5EUWCF0bIA0ssMmPBTVrfVs=
 		</data>
 		<key>Modules/AcessoBio.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<data>
@@ -150,11 +166,11 @@
 		</data>
 		<key>Modules/AcessoBio.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		kb/lYsVVsRY8c84zIELJMDcv6E4=
+		zILo5EUWCF0bIA0ssMmPBTVrfVs=
 		</data>
 		<key>Modules/AcessoBio.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		IdHLGj6OL47bntXjxZXlG1gzd2k=
+		lHvTJp/z7dxNLKjiNX/WUL6kNo4=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -178,21 +194,21 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			GDkrMvmzCBYEx5HMXPPazKnKvy4nXBqkW74+TLPX2As=
+			vQ/yX5GYzanAgMexBtN4H+h2FcUO13osF6g/mYNJ3dU=
 			</data>
 		</dict>
 		<key>Headers/AcessoBio.h</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			cyt3+7VZmA5TrzY69ewhrMAMXrMPy385SlPermH0xzE=
+			cyiSfbstWYKXcc3erp6y7QpA1Abm52tu3YBrZ45xTTM=
 			</data>
 		</dict>
 		<key>Headers/AcessoBioCameraDelegate.h</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			q+wvviKSpBLPTfNXhFXDHLD0KFlaa9jumNckwfS/ALo=
+			HD/cjcPkzQ4WQ+MrBX6S0iWOSORHA1GUJFYQTeKzE7A=
 			</data>
 		</dict>
 		<key>Headers/AcessoBioCameraImpl.h</key>
@@ -234,7 +250,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			XVn8L8ScvaUxhobvhbDBkoasVLkONbxmKHnABnlUt3s=
+			7vD0+//RKgDQmFhYc+rE2KyD/wFyiMIRBlL251C2Ckk=
 			</data>
 		</dict>
 		<key>Headers/AcessoBioManagerDelegate.h</key>
@@ -349,6 +365,34 @@
 			octnM5tnUJtXCanOZ8SVp9oD+nzH4x31GZ+C3AJMHEw=
 			</data>
 		</dict>
+		<key>Headers/UnicoListener.h</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			XNtgXcn8kiN24/oFrOZkWWXNjGPkzJUu0sJwqaiCeSQ=
+			</data>
+		</dict>
+		<key>Headers/UnicoOpener.h</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			b4C7hoWg/hC/psXQDJ6lwjpcWhNd80+d5dR7q9+DjYE=
+			</data>
+		</dict>
+		<key>Headers/UnicoPrepareListener.h</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			cpcP5Lpqy0KeWaRyYClgTvl1ligpPWOGSz5W9Ao4zFs=
+			</data>
+		</dict>
+		<key>Headers/UnicoResultListener.h</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			PnU7SkDFmRQeQQMI8tCg1w2iMtYbaJdgqAEFsW69K3w=
+			</data>
+		</dict>
 		<key>Headers/iAcessoBioBuilder.h</key>
 		<dict>
 			<key>hash2</key>
@@ -367,7 +411,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			FFjQ0rV3ImOrLQjROUAzmQYvmid3R6uH5BhX6iNCj4c=
+			0UD4fBkev35SPMgu8n95lGruR4Ct7l7fas/pBydbnoU=
 			</data>
 		</dict>
 		<key>Modules/AcessoBio.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
@@ -381,14 +425,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			FFjQ0rV3ImOrLQjROUAzmQYvmid3R6uH5BhX6iNCj4c=
+			0UD4fBkev35SPMgu8n95lGruR4Ct7l7fas/pBydbnoU=
 			</data>
 		</dict>
 		<key>Modules/AcessoBio.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			b7atgC9NgASTtRtoyh4tWBECMtrvHIEt9EZIVZgjmj4=
+			7a9M8uSIE/U7pkpJJ49nFN8n/mOKsB5IZTZXCwDqYEA=
 			</data>
 		</dict>
 		<key>Modules/AcessoBio.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
@@ -402,7 +446,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			OfZZH3yCfsgVzsBzAUlC7QfJfiaslgby/m5UuDTKNrc=
+			ObweEhTD+UIOW7mU/g1lgTF1ujz2LE5cTsk8OE2Al8U=
 			</data>
 		</dict>
 		<key>Modules/AcessoBio.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
@@ -416,14 +460,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			OfZZH3yCfsgVzsBzAUlC7QfJfiaslgby/m5UuDTKNrc=
+			ObweEhTD+UIOW7mU/g1lgTF1ujz2LE5cTsk8OE2Al8U=
 			</data>
 		</dict>
 		<key>Modules/AcessoBio.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			yBp2laHyN6HHTSsh532MtQkkRp+s8o611jVlx5G3hp4=
+			pRptmvO85wSJE7URXC1xYHbiQSD0f9EPHNLAuvP1OeU=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>
