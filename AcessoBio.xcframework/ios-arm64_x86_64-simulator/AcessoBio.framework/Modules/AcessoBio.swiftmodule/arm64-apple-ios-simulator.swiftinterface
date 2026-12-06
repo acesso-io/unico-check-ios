@@ -123,12 +123,14 @@ extension AcessoBio.UnicoFaceCameraPresenter : AcessoBio.UnicoFaceCameraPresente
   case AUTHENTICATION_HOST_NOT_REGISTERED = 73303
   case AUTHENTICATION_APP_TOKEN_INVALID = 73304
   case AUTHENTICATION_APP_TOKEN_EXPIRED = 73305
+  case WEBAPP_SESSION_NOT_READY = 73306
   case SDK_GET_SESSION_FAILED = 73703
   case SESSION_STATUS_USER_CANCELLED = 73704
   case SESSION_STATUS_TIMEOUT = 73710
   case ENCRYPTION_ERROR = 73800
   case CONSENT_NOT_GIVEN_ERROR = 73740
   case ON_SUCCESS_NOT_IMPLEMENTED = 74001
+  case PREPARE_SDKS_ERROR = 74100
   case CAPTURE_NOT_STARTED_CAPTURE_ID = 737220
   #if compiler(>=5.3) && $NonescapableTypes
   public init?(rawValue: Swift.Int)
@@ -277,6 +279,7 @@ extension AcessoBio.UnicoCheckLivenessAdapter {
   @objc func onSuccessConsent()
   @objc func onErrorConsent()
   @objc(onProgressUpdate:) optional func onProgressUpdate(_ event: AcessoBio.ProgressEvent)
+  @objc optional func onDismissedWithoutResult()
 }
 @objc @_hasMissingDesignatedInitializers final public class SAdapter : ObjectiveC.NSObject, AcessoBio.SAdapterProtocol {
   @objc final public var nativeLocation: _LocationEssentials.CLLocation?

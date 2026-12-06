@@ -10,15 +10,15 @@
 		</data>
 		<key>Headers/AcessoBio-Swift.h</key>
 		<data>
-		+/NfQvqveM3lL3bycebqcGK/zh8=
+		d4Vs8PAzmQoXzYKKbo41wxoI5dA=
 		</data>
 		<key>Headers/AcessoBio.h</key>
 		<data>
-		GI0tggDs/TGNRCsYDa4mQSU1QBY=
+		IUixbWWILELoTbPnEqKLrTCGHBI=
 		</data>
 		<key>Headers/AcessoBioCameraDelegate.h</key>
 		<data>
-		sbqkEbhIwxAiIpi7SZS8dBN+CcQ=
+		lPaceZU17/XZ1M4+UpgQPWBqEns=
 		</data>
 		<key>Headers/AcessoBioCameraImpl.h</key>
 		<data>
@@ -42,7 +42,7 @@
 		</data>
 		<key>Headers/AcessoBioManager.h</key>
 		<data>
-		lfdaKbjzrfkI4arB2EP6sl76SDU=
+		RQpBBmI8hesc0Is7E7SUnONoMuo=
 		</data>
 		<key>Headers/AcessoBioManagerDelegate.h</key>
 		<data>
@@ -108,6 +108,22 @@
 		<data>
 		bShXwFJnxi7VxXFP6KPAB9bL7g0=
 		</data>
+		<key>Headers/UnicoListener.h</key>
+		<data>
+		gH1xRCskU+llMDajR3ZUkMZVybU=
+		</data>
+		<key>Headers/UnicoOpener.h</key>
+		<data>
+		D715gHJMjxEQJZtYAYN4hp9C4ag=
+		</data>
+		<key>Headers/UnicoPrepareListener.h</key>
+		<data>
+		N5cGMtOmcuvEuqaQ+LIq9F2zDLU=
+		</data>
+		<key>Headers/UnicoResultListener.h</key>
+		<data>
+		9KeN1PEvkSYoT+HuYmiAfRJAHAc=
+		</data>
 		<key>Headers/iAcessoBioBuilder.h</key>
 		<data>
 		o3qoglPwMhtDrRMGYs0hwfY8B6s=
@@ -122,7 +138,7 @@
 		</data>
 		<key>Modules/AcessoBio.swiftmodule/arm64-apple-ios.private.swiftinterface</key>
 		<data>
-		9h7xpXf3a8kutf/P2fk++q+5Md8=
+		zEoa57em9aDEq+j0sY42ISMXkQY=
 		</data>
 		<key>Modules/AcessoBio.swiftmodule/arm64-apple-ios.swiftdoc</key>
 		<data>
@@ -130,11 +146,11 @@
 		</data>
 		<key>Modules/AcessoBio.swiftmodule/arm64-apple-ios.swiftinterface</key>
 		<data>
-		9h7xpXf3a8kutf/P2fk++q+5Md8=
+		zEoa57em9aDEq+j0sY42ISMXkQY=
 		</data>
 		<key>Modules/AcessoBio.swiftmodule/arm64-apple-ios.swiftmodule</key>
 		<data>
-		rFcBu+FrxbnMHw3MJob1ABKO1ww=
+		ud9/EadM/6PrztQ9LDK3DF1dUEk=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -158,21 +174,21 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			Ku5ELnilaxEWeGdOHBBYmqrg4s2AzksQMQwItq8dqSw=
+			3NvfvntqheRAW+w22GFrG2agMDTudcJqzuQA9Z3IYUA=
 			</data>
 		</dict>
 		<key>Headers/AcessoBio.h</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			cyt3+7VZmA5TrzY69ewhrMAMXrMPy385SlPermH0xzE=
+			cyiSfbstWYKXcc3erp6y7QpA1Abm52tu3YBrZ45xTTM=
 			</data>
 		</dict>
 		<key>Headers/AcessoBioCameraDelegate.h</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			q+wvviKSpBLPTfNXhFXDHLD0KFlaa9jumNckwfS/ALo=
+			HD/cjcPkzQ4WQ+MrBX6S0iWOSORHA1GUJFYQTeKzE7A=
 			</data>
 		</dict>
 		<key>Headers/AcessoBioCameraImpl.h</key>
@@ -214,7 +230,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			XVn8L8ScvaUxhobvhbDBkoasVLkONbxmKHnABnlUt3s=
+			7vD0+//RKgDQmFhYc+rE2KyD/wFyiMIRBlL251C2Ckk=
 			</data>
 		</dict>
 		<key>Headers/AcessoBioManagerDelegate.h</key>
@@ -329,6 +345,34 @@
 			octnM5tnUJtXCanOZ8SVp9oD+nzH4x31GZ+C3AJMHEw=
 			</data>
 		</dict>
+		<key>Headers/UnicoListener.h</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			XNtgXcn8kiN24/oFrOZkWWXNjGPkzJUu0sJwqaiCeSQ=
+			</data>
+		</dict>
+		<key>Headers/UnicoOpener.h</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			b4C7hoWg/hC/psXQDJ6lwjpcWhNd80+d5dR7q9+DjYE=
+			</data>
+		</dict>
+		<key>Headers/UnicoPrepareListener.h</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			cpcP5Lpqy0KeWaRyYClgTvl1ligpPWOGSz5W9Ao4zFs=
+			</data>
+		</dict>
+		<key>Headers/UnicoResultListener.h</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			PnU7SkDFmRQeQQMI8tCg1w2iMtYbaJdgqAEFsW69K3w=
+			</data>
+		</dict>
 		<key>Headers/iAcessoBioBuilder.h</key>
 		<dict>
 			<key>hash2</key>
@@ -347,7 +391,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			CjH6n2mrrxwqUrw1cRuip4DVU1YqILjZjpOw/+/EojU=
+			Y3KXUx2flzKzco09ATTCVduPhGz6p6e76Sw0yebc7NU=
 			</data>
 		</dict>
 		<key>Modules/AcessoBio.swiftmodule/arm64-apple-ios.swiftdoc</key>
@@ -361,14 +405,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			CjH6n2mrrxwqUrw1cRuip4DVU1YqILjZjpOw/+/EojU=
+			Y3KXUx2flzKzco09ATTCVduPhGz6p6e76Sw0yebc7NU=
 			</data>
 		</dict>
 		<key>Modules/AcessoBio.swiftmodule/arm64-apple-ios.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			pJyOQJjwCS5EtEgEvwJ9QP538hsy9SIesH1PY2oRcwM=
+			Dn1rFbCM6SKzY0T36dqL8Cw4d7agtE7RUmJgSXNa5uY=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>

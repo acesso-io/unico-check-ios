@@ -586,6 +586,7 @@ SWIFT_PROTOCOL("_TtP9AcessoBio24SAdapterProtocolDelegate_")
 - (void)onErrorConsent;
 @optional
 - (void)onProgressUpdate:(ProgressEvent * _Nonnull)event;
+- (void)onDismissedWithoutResult;
 @end
 
 SWIFT_CLASS("_TtC9AcessoBio27SDKConfigResponseDTOAdapter")
@@ -786,6 +787,7 @@ typedef SWIFT_ENUM(NSInteger, UnicoEnumsIErrors, open) {
   UnicoEnumsIErrorsAUTHENTICATION_HOST_NOT_REGISTERED = 73303,
   UnicoEnumsIErrorsAUTHENTICATION_APP_TOKEN_INVALID = 73304,
   UnicoEnumsIErrorsAUTHENTICATION_APP_TOKEN_EXPIRED = 73305,
+  UnicoEnumsIErrorsWEBAPP_SESSION_NOT_READY = 73306,
 /// Camera Response
   UnicoEnumsIErrorsSDK_GET_SESSION_FAILED = 73703,
   UnicoEnumsIErrorsSESSION_STATUS_USER_CANCELLED = 73704,
@@ -795,6 +797,7 @@ typedef SWIFT_ENUM(NSInteger, UnicoEnumsIErrors, open) {
 /// Consent
   UnicoEnumsIErrorsCONSENT_NOT_GIVEN_ERROR = 73740,
   UnicoEnumsIErrorsON_SUCCESS_NOT_IMPLEMENTED = 74001,
+  UnicoEnumsIErrorsPREPARE_SDKS_ERROR = 74100,
   UnicoEnumsIErrorsCAPTURE_NOT_STARTED_CAPTURE_ID = 737220,
 };
 
@@ -1548,6 +1551,7 @@ SWIFT_PROTOCOL("_TtP9AcessoBio24SAdapterProtocolDelegate_")
 - (void)onErrorConsent;
 @optional
 - (void)onProgressUpdate:(ProgressEvent * _Nonnull)event;
+- (void)onDismissedWithoutResult;
 @end
 
 SWIFT_CLASS("_TtC9AcessoBio27SDKConfigResponseDTOAdapter")
@@ -1748,6 +1752,7 @@ typedef SWIFT_ENUM(NSInteger, UnicoEnumsIErrors, open) {
   UnicoEnumsIErrorsAUTHENTICATION_HOST_NOT_REGISTERED = 73303,
   UnicoEnumsIErrorsAUTHENTICATION_APP_TOKEN_INVALID = 73304,
   UnicoEnumsIErrorsAUTHENTICATION_APP_TOKEN_EXPIRED = 73305,
+  UnicoEnumsIErrorsWEBAPP_SESSION_NOT_READY = 73306,
 /// Camera Response
   UnicoEnumsIErrorsSDK_GET_SESSION_FAILED = 73703,
   UnicoEnumsIErrorsSESSION_STATUS_USER_CANCELLED = 73704,
@@ -1757,6 +1762,7 @@ typedef SWIFT_ENUM(NSInteger, UnicoEnumsIErrors, open) {
 /// Consent
   UnicoEnumsIErrorsCONSENT_NOT_GIVEN_ERROR = 73740,
   UnicoEnumsIErrorsON_SUCCESS_NOT_IMPLEMENTED = 74001,
+  UnicoEnumsIErrorsPREPARE_SDKS_ERROR = 74100,
   UnicoEnumsIErrorsCAPTURE_NOT_STARTED_CAPTURE_ID = 737220,
 };
 
