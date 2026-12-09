@@ -6,8 +6,11 @@
 
 NS_ASSUME_NONNULL_BEGIN
 
-/// Handed to `UnicoPrepareListener.onReady:`. Valid for one `open:` only: a second call, an opener of a
-/// replaced prepare and an opener whose preparation expired answer `UnicoResultListener.onError:` with 73306.
+/// Handed to `UnicoPrepareListener.onReady:`. It opens one capture: a success, an error, or a check that fails
+/// before the capture opens ends it, and from then on `open:` answers `UnicoResultListener.onError:` with 73306,
+/// as it does for an opener whose prepare was replaced and one whose preparation expired.
+/// A manual close does not end it: the same opener shows the capture again where the user stopped. Handle 73306
+/// after a manual close all the same, since not every capture can be shown again.
 NS_SWIFT_NAME(UnicoOpener)
 @protocol UnicoOpener <NSObject>
 

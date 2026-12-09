@@ -19,6 +19,10 @@ NS_SWIFT_NAME(UnicoListener)
 - (void)onError:(ErrorBio *)error NS_SWIFT_NAME(onError(_:));
 
 /// The user closed the capture without finishing it. Delivered here only, never as an error of the result listener.
+///
+/// A `UnicoOpener` whose preparation was only minimised opens again from here. Reopening with no condition traps
+/// the user, because every close triggers another open and no 73306 breaks the sequence any more: gate it on a
+/// user action or on a number of attempts you count.
 - (void)onUserClosed NS_SWIFT_NAME(onUserClosed());
 
 @end
