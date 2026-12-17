@@ -10,7 +10,7 @@
 		</data>
 		<key>Headers/AcessoBio-Swift.h</key>
 		<data>
-		yH8s3gqjEezDTWm5WTDza9Mphfg=
+		jffeag31jE06p6Jgr9RVSiBzyKM=
 		</data>
 		<key>Headers/AcessoBio.h</key>
 		<data>
@@ -114,7 +114,7 @@
 		</data>
 		<key>Headers/UnicoOpener.h</key>
 		<data>
-		lXBi2NtPShIq6KIZ2ygDZaki3XU=
+		oHVOWaD6JTYeHoCJ78riBmfhwdU=
 		</data>
 		<key>Headers/UnicoPrepareListener.h</key>
 		<data>
@@ -130,7 +130,7 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		Ib3xDQP2RoG5fHN0CQB1bQxeO6s=
+		BdNk9fCRFBzYlwQADnubapEQcwQ=
 		</data>
 		<key>Modules/AcessoBio.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
@@ -138,19 +138,19 @@
 		</data>
 		<key>Modules/AcessoBio.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		2hVozGBZkthDOisWFvbQJWZl5NU=
+		LJmPztaRD4IUmVGNwjv4+eoo/VU=
 		</data>
 		<key>Modules/AcessoBio.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		KTd6u4ZpI+YP5Lmrx9zbNdPcDmM=
+		IF1Lpzu0t63YGspCjWrr7pb/K44=
 		</data>
 		<key>Modules/AcessoBio.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		2hVozGBZkthDOisWFvbQJWZl5NU=
+		LJmPztaRD4IUmVGNwjv4+eoo/VU=
 		</data>
 		<key>Modules/AcessoBio.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		/oX7qIycNxIMhdYh4IUie7BuRWg=
+		ehyPu4zwls6urJd+7IJD5eE9FEo=
 		</data>
 		<key>Modules/AcessoBio.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
@@ -158,19 +158,19 @@
 		</data>
 		<key>Modules/AcessoBio.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		bWq69/vkmyiczh1QEYephGGLafg=
+		NoS7F6aMo9D4RhhOaHG5ebC1I4w=
 		</data>
 		<key>Modules/AcessoBio.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		tkeVV6efLcveeewS+f2Mn02DDqc=
+		PhIMuPaycinUzTm2FJnvwGu6f2k=
 		</data>
 		<key>Modules/AcessoBio.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		bWq69/vkmyiczh1QEYephGGLafg=
+		NoS7F6aMo9D4RhhOaHG5ebC1I4w=
 		</data>
 		<key>Modules/AcessoBio.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		dmXF6OOIbgle0YipqqxKTY8/Ztk=
+		BW4lVsMKpIVLiTrwkEUuHCrWFpA=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -194,7 +194,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			vQ/yX5GYzanAgMexBtN4H+h2FcUO13osF6g/mYNJ3dU=
+			9Hn+YfiXQOcultMnajhpbRO7fdicYJguEStfY14AkZA=
 			</data>
 		</dict>
 		<key>Headers/AcessoBio.h</key>
@@ -376,7 +376,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			Wpijy4B6A24nJ0Lmba0psHprnGGOrJNiYlszYyIsVsg=
+			tWnSkjdMBO603nrdREQVcg69Pt3nPioREG4YyaPA2ig=
 			</data>
 		</dict>
 		<key>Headers/UnicoPrepareListener.h</key>
@@ -411,28 +411,28 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			chynMeFZg0EYDtpB031EcgLNTKDjKvBQtdDoLzFG7R4=
+			XlAsNG6g7XxLc0SffIFLue5JZXGLUYxvPYNcgtQSg7A=
 			</data>
 		</dict>
 		<key>Modules/AcessoBio.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			67twveBKSceWeHHJJjGu/qwSeSb4P5md7h2Q7YjS9Lg=
+			rSEJbVRMWyDlkKMHJlK86Xs0IYBgY69esobD25LcxAY=
 			</data>
 		</dict>
 		<key>Modules/AcessoBio.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			chynMeFZg0EYDtpB031EcgLNTKDjKvBQtdDoLzFG7R4=
+			XlAsNG6g7XxLc0SffIFLue5JZXGLUYxvPYNcgtQSg7A=
 			</data>
 		</dict>
 		<key>Modules/AcessoBio.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			hcsfSLp46EemC2rMet6PMzlIm5clALEvXFnYk+1ojfc=
+			fuQJiVXuwhiJSwTPFKapyK2So3ESfQ3auuEoBGMMtf8=
 			</data>
 		</dict>
 		<key>Modules/AcessoBio.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
@@ -446,28 +446,28 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			KfbqxDpfRRWKC2UI/tujevQsEI/M4BH6yj3lHePJOM0=
+			vADhykV1uOnK/DHU2Jj+6sMP+VG8op80xqdtKM4aIKA=
 			</data>
 		</dict>
 		<key>Modules/AcessoBio.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			v0paD5LWqfmDRnhYLzv+8iHuWTkO3oBqYg2iTTV2G8E=
+			xTrNWIewsbQcB73+f914BHoZggjON4NBHeqwd4pt4Ag=
 			</data>
 		</dict>
 		<key>Modules/AcessoBio.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			KfbqxDpfRRWKC2UI/tujevQsEI/M4BH6yj3lHePJOM0=
+			vADhykV1uOnK/DHU2Jj+6sMP+VG8op80xqdtKM4aIKA=
 			</data>
 		</dict>
 		<key>Modules/AcessoBio.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			GVf8JfBPPTf+2/r5BWFjDvWztqX6rAgqHRoCtnO6cb0=
+			kzgvqrYjZrniQqv0BuBBxqPKdtkiZmE9d15Nj70PRiY=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>

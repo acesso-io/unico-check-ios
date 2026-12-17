@@ -689,6 +689,83 @@ SWIFT_CLASS("_TtC9AcessoBio25UnicoCameraMetadataOutput")
 - (nonnull instancetype)init OBJC_DESIGNATED_INITIALIZER;
 @end
 
+@protocol UnicoCaptureListener;
+@protocol iAcessoBioBuilder;
+@protocol UnicoResultListener;
+/// Prepare the capture once, open it from any screen. The SDK keeps the preparation for you: no <code>AcessoBioManager</code>,
+/// <code>UnicoOpener</code> or app-scoped holder to write, and no view controller of yours retained.
+/// \code
+/// UnicoCapture.prepare(webAppToken: token, listener: self) { $0.setEnvironment(.PROD) }
+/// // ... any screen, later:
+/// if UnicoCapture.isReady() { UnicoCapture.open(from: self, listener: resultListener) }
+///
+/// \endcodeContract:
+/// <ul>
+///   <li>
+///     Main thread. <code>prepare</code>, <code>open</code> and <code>clear</code> called from another thread run on the main queue later;
+///     <code>isReady</code> answers false off the main thread.
+///   </li>
+///   <li>
+///     <code>prepare</code>: call it once a window is on screen.
+///     It replaces the previous preparation. While a capture opened by this class is on screen it is refused with
+///     <code>onFailed</code> 73306.
+///   </li>
+///   <li>
+///     <code>isReady</code> is exact: false while the capture is on screen, after a success or an error, and after <code>clear</code>; true
+///     again after the user closes a capture that was loaded hidden.
+///   </li>
+///   <li>
+///     <code>open</code> presents from <code>viewController</code>, which must be in a window, presenting nothing and not in a transition.
+///     A navigation, tab bar, split or page view controller stands for the screen it shows. When nothing is ready,
+///     or <code>viewController</code> cannot present now, it answers 73306 through <code>UnicoResultListener.onError(_:)</code>, possibly
+///     before <code>open</code> returns; in the second case the preparation is kept.
+///   </li>
+///   <li>
+///     The <code>UnicoResultListener</code> of <code>open</code> is held strongly.
+///   </li>
+///   <li>
+///     Same process only. There is no automatic re-prepare.
+///   </li>
+/// </ul>
+SWIFT_CLASS("_TtC9AcessoBio12UnicoCapture")
+@interface UnicoCapture : NSObject
+- (nonnull instancetype)init SWIFT_UNAVAILABLE;
++ (nonnull instancetype)new SWIFT_UNAVAILABLE_MSG("-init is unavailable");
+/// Prepares the assets ahead of <code>prepare</code>, so the first capture starts faster. Call it once, at app launch,
+/// from any thread. It never reports an error.
++ (void)warmUpWithEnvironment:(EnvironmentEnum)environment;
+/// Loads the capture hidden and tells <code>listener</code> when it is ready. <code>configure</code> receives the builder before
+/// it is built (environment, theme, locale); never call <code>build()</code> on it.
++ (void)prepareWithWebAppToken:(NSString * _Nonnull)webAppToken listener:(id <UnicoCaptureListener> _Nullable)listener configure:(void (^ _Nullable)(id <iAcessoBioBuilder> _Nonnull))configure;
+/// True when <code>open</code> can show the prepared capture now.
++ (BOOL)isReady SWIFT_WARN_UNUSED_RESULT;
+/// Shows the capture from <code>viewController</code>; the outcome arrives through <code>listener</code>.
++ (void)openFromViewController:(UIViewController * _Nonnull)viewController listener:(id <UnicoResultListener> _Nonnull)listener;
+/// Drops the current preparation, if any. A capture that is on screen is not interrupted: its result is no
+/// longer delivered, and <code>prepare</code> is refused until it ends.
++ (void)clear;
+@end
+
+/// Hears <code>UnicoCapture</code>: the preparation and the events of the capture that are not its result. The result goes to
+/// the <code>UnicoResultListener</code> given to <code>UnicoCapture.open(from:listener:)</code>. Callbacks arrive on the main queue.
+/// <code>UnicoCapture</code> holds this listener strongly.
+SWIFT_PROTOCOL("_TtP9AcessoBio20UnicoCaptureListener_")
+@protocol UnicoCaptureListener <NSObject>
+/// The capture is loaded and <code>UnicoCapture.isReady()</code> is true.
+- (void)onReady;
+/// The preparation failed (invalid or expired token, configuration or WebApp failure, 73306 when
+/// a capture is on screen), or the hidden capture reported an error after it was ready, including after the user
+/// closed it. <code>UnicoCapture.isReady()</code> is false here; prepare again with a new token.
+- (void)onFailed:(ErrorBio * _Nonnull)error;
+/// Same contract as <code>UnicoListener.onError(_:)</code>: errors outside the result of a capture.
+- (void)onError:(ErrorBio * _Nonnull)error;
+/// The user closed the capture. When it was loaded hidden, <code>UnicoCapture.isReady()</code> is already true again here
+/// and the capture opens again where the user stopped; when it was not, the close ended the preparation and
+/// <code>isReady()</code> is false, so <code>prepare</code> again. The capture screen is already gone here, so an <code>open</code> or a
+/// <code>prepare</code> from inside this callback works.
+- (void)onUserClosed;
+@end
+
 SWIFT_CLASS("_TtC9AcessoBio25UnicoCheckLivenessAdapter")
 @interface UnicoCheckLivenessAdapter : NSObject
 - (nonnull instancetype)initWithViewController:(UIViewController * _Nonnull)viewController sdkToken:(SDKConfigResponseDTOAdapter * _Nonnull)sdkToken bioThemeDelegate:(id <AcessoBioThemeDelegate> _Nullable)bioThemeDelegate environment:(EnvironmentEnum)environment hostInfo:(NSString * _Nullable)hostInfo hostKey:(NSString * _Nonnull)hostKey;
@@ -898,6 +975,9 @@ SWIFT_CLASS("_TtC9AcessoBio8UnicoSDK")
 @interface UnicoSDK : NSObject
 - (nonnull instancetype)init SWIFT_UNAVAILABLE;
 + (nonnull instancetype)new SWIFT_UNAVAILABLE_MSG("-init is unavailable");
+/// Prepares the assets ahead of the first capture, so it starts faster. Call it once, at app launch, from any
+/// thread. It never reports an error and does not replace <code>prepare</code>.
++ (void)warmUpWithEnvironment:(EnvironmentEnum)environment;
 + (void)initializeSDKWithConfig:(id <AcessoBioConfigDataSource> _Nonnull)config;
 + (void)initializeSDKWithConfig:(id <AcessoBioConfigDataSource> _Nonnull)config environment:(EnvironmentEnum)environment;
 /// SilentAuth entered with the webAppToken of a process created by the integrator’s backend, without an sdkKey

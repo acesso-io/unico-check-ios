@@ -898,6 +898,9 @@ SWIFT_CLASS("_TtC9AcessoBio8UnicoSDK")
 @interface UnicoSDK : NSObject
 - (nonnull instancetype)init SWIFT_UNAVAILABLE;
 + (nonnull instancetype)new SWIFT_UNAVAILABLE_MSG("-init is unavailable");
+/// Prepares the assets ahead of the first capture, so it starts faster. Call it once, at app launch, from any
+/// thread. It never reports an error and does not replace <code>prepare</code>.
++ (void)warmUpWithEnvironment:(EnvironmentEnum)environment;
 + (void)initializeSDKWithConfig:(id <AcessoBioConfigDataSource> _Nonnull)config;
 + (void)initializeSDKWithConfig:(id <AcessoBioConfigDataSource> _Nonnull)config environment:(EnvironmentEnum)environment;
 /// SilentAuth entered with the webAppToken of a process created by the integrator’s backend, without an sdkKey
@@ -1863,6 +1866,9 @@ SWIFT_CLASS("_TtC9AcessoBio8UnicoSDK")
 @interface UnicoSDK : NSObject
 - (nonnull instancetype)init SWIFT_UNAVAILABLE;
 + (nonnull instancetype)new SWIFT_UNAVAILABLE_MSG("-init is unavailable");
+/// Prepares the assets ahead of the first capture, so it starts faster. Call it once, at app launch, from any
+/// thread. It never reports an error and does not replace <code>prepare</code>.
++ (void)warmUpWithEnvironment:(EnvironmentEnum)environment;
 + (void)initializeSDKWithConfig:(id <AcessoBioConfigDataSource> _Nonnull)config;
 + (void)initializeSDKWithConfig:(id <AcessoBioConfigDataSource> _Nonnull)config environment:(EnvironmentEnum)environment;
 /// SilentAuth entered with the webAppToken of a process created by the integrator’s backend, without an sdkKey
