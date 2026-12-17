@@ -540,6 +540,7 @@ public protocol Cancellable {
   @objc optional func getHostInfo() -> Swift.String
 }
 @_inheritsConvenienceInitializers @_hasMissingDesignatedInitializers @objc final public class UnicoSDK : ObjectiveC.NSObject {
+  @objc(warmUpWithEnvironment:) public static func warmUp(environment: AcessoBio.EnvironmentEnum)
   @objc public static func initializeSDK(config: any AcessoBio.AcessoBioConfigDataSource)
   @objc public static func initializeSDK(config: any AcessoBio.AcessoBioConfigDataSource, environment: AcessoBio.EnvironmentEnum)
   @objc public static func initializeSDK(webAppToken: Swift.String)
@@ -550,6 +551,22 @@ public protocol Cancellable {
   #if compiler(>=5.3) && $NonescapableTypes
   public static func startSilentValidation(prepareInfo: AcessoBio.PrepareInfo, completion: @escaping (Swift.Result<Swift.Void, AcessoBio.ErrorBio>) -> Swift.Void)
   #endif
+  @objc deinit
+}
+@objc public protocol UnicoCaptureListener : ObjectiveC.NSObjectProtocol {
+  @objc func onReady()
+  @objc(onFailed:) func onFailed(_ error: AcessoBio.ErrorBio)
+  @objc(onError:) func onError(_ error: AcessoBio.ErrorBio)
+  @objc func onUserClosed()
+}
+@_inheritsConvenienceInitializers @_hasMissingDesignatedInitializers @objc final public class UnicoCapture : ObjectiveC.NSObject {
+  @objc(warmUpWithEnvironment:) public static func warmUp(environment: AcessoBio.EnvironmentEnum)
+  #if compiler(>=5.3) && $NonescapableTypes
+  @objc(prepareWithWebAppToken:listener:configure:) public static func prepare(webAppToken: Swift.String, listener: (any AcessoBio.UnicoCaptureListener)?, configure: ((any AcessoBio.iAcessoBioBuilder) -> Swift.Void)? = nil)
+  #endif
+  @objc public static func isReady() -> Swift.Bool
+  @objc(openFromViewController:listener:) public static func open(from viewController: UIKit.UIViewController, listener: any AcessoBio.UnicoResultListener)
+  @objc public static func clear()
   @objc deinit
 }
 @objc public class CallbackDTO : ObjectiveC.NSObject {

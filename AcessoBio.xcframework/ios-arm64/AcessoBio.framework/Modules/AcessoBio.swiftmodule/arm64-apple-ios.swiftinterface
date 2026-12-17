@@ -541,6 +541,7 @@ public protocol Cancellable {
   @objc optional func getHostInfo() -> Swift.String
 }
 @_inheritsConvenienceInitializers @_hasMissingDesignatedInitializers @objc final public class UnicoSDK : ObjectiveC.NSObject {
+  @objc(warmUpWithEnvironment:) public static func warmUp(environment: AcessoBio.EnvironmentEnum)
   @objc public static func initializeSDK(config: any AcessoBio.AcessoBioConfigDataSource)
   @objc public static func initializeSDK(config: any AcessoBio.AcessoBioConfigDataSource, environment: AcessoBio.EnvironmentEnum)
   @objc public static func initializeSDK(webAppToken: Swift.String)
