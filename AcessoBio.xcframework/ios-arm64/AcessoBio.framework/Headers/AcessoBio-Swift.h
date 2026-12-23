@@ -702,7 +702,7 @@ SWIFT_CLASS("_TtC9AcessoBio25UnicoCheckLivenessAdapter")
 SWIFT_CLASS("_TtC9AcessoBio16UnicoCheckThemes")
 @interface UnicoCheckThemes : NSObject <AcessoBioThemeDelegate>
 @property (nonatomic, strong) id <AcessoBioThemeDelegate> _Null_unspecified defaultTheme;
-@property (nonatomic, strong) id <AcessoBioThemeDelegate> _Null_unspecified acessoBioThemeDelegate;
+@property (nonatomic, weak) id <AcessoBioThemeDelegate> _Nullable acessoBioThemeDelegate;
 - (nonnull instancetype)initWithCurrentTheme:(id _Nonnull)currentTheme defaultTheme:(id <AcessoBioThemeDelegate> _Null_unspecified)defaultTheme completion:(void (^ _Nonnull)(id <AcessoBioThemeDelegate> _Nullable, NSString * _Nullable))completion OBJC_DESIGNATED_INITIALIZER;
 - (id _Null_unspecified)getColorBackground SWIFT_WARN_UNUSED_RESULT;
 - (id _Null_unspecified)getColorBoxMessage SWIFT_WARN_UNUSED_RESULT;

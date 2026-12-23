@@ -168,7 +168,7 @@ extension AcessoBio.ErrorBio : Swift.Error {
 }
 @objc public class UnicoCheckThemes : ObjectiveC.NSObject, AcessoBio.AcessoBioThemeDelegate {
   @objc public var defaultTheme: (any AcessoBio.AcessoBioThemeDelegate)!
-  @objc public var acessoBioThemeDelegate: (any AcessoBio.AcessoBioThemeDelegate)!
+  @objc weak public var acessoBioThemeDelegate: (any AcessoBio.AcessoBioThemeDelegate)?
   #if compiler(>=5.3) && $NonescapableTypes
   @objc public init(currentTheme: Any, defaultTheme: (any AcessoBio.AcessoBioThemeDelegate)!, completion: @escaping ((any AcessoBio.AcessoBioThemeDelegate)?, Swift.String?) -> Swift.Void)
   #endif

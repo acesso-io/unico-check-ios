@@ -112,7 +112,7 @@ typedef NS_ENUM(NSInteger, LanguageOrigin) {
 
 #pragma mark - Custom
 
-@property (nonatomic, weak) id<AcessoBioThemeDelegate>_Nullable theme;
+@property (nonatomic, strong) id<AcessoBioThemeDelegate>_Nullable theme;
 - (void)setAutoCapture:(BOOL)isEnabled;
 - (void)setSmartFrame:(BOOL)isEnabled;
 @property (readonly) BOOL isAutoCapture;
